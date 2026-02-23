@@ -1,0 +1,11 @@
+<svg width="1200" height="700" viewBox="0 0 1200 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="700" fill="#F5F9FF"/>
+  <rect x="190" y="300" width="820" height="280" rx="20" fill="#D6E5F5"/>
+  <path d="M150 330L600 140L1050 330V360H150V330Z" fill="#3E6E9D"/>
+  <rect x="360" y="390" width="150" height="190" fill="#FFFFFF"/>
+  <rect x="600" y="420" width="110" height="160" fill="#FFFFFF"/>
+  <rect x="760" y="420" width="110" height="160" fill="#FFFFFF"/>
+  <text x="260" y="110" fill="#0F4C81" font-family="Arial, sans-serif" font-size="42" font-weight="700">
+    First-Time Buyer Guide
+  </text>
+</svg>

@@ -1,0 +1,12 @@
+<svg width="1200" height="700" viewBox="0 0 1200 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="700" fill="#F4FBF7"/>
+  <rect y="420" width="1200" height="280" fill="#C9E8D4"/>
+  <circle cx="260" cy="350" r="120" fill="#6DAF7D"/>
+  <circle cx="470" cy="330" r="140" fill="#5E9F6E"/>
+  <circle cx="760" cy="360" r="110" fill="#6DAF7D"/>
+  <rect x="900" y="300" width="170" height="280" fill="#E5EEF6"/>
+  <path d="M870 320L985 230L1100 320V350H870V320Z" fill="#3E6E9D"/>
+  <text x="90" y="110" fill="#2F6A45" font-family="Arial, sans-serif" font-size="44" font-weight="700">
+    Washington Park
+  </text>
+</svg>
