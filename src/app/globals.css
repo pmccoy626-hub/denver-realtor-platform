@@ -152,3 +152,62 @@ main {
     grid-template-columns: 1fr;
   }
 }
+
+/* Homepage components */
+.btn {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background: var(--accent);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.approach-list,
+.process-list {
+  list-style: none;
+  margin: 1.5rem 0;
+  padding: 0;
+}
+
+.approach-list li,
+.process-list li {
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  border-radius: 12px;
+}
+
+.approach-list h3,
+.process-list strong {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.neighborhood-links {
+  list-style: none;
+  margin: 1rem 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+}
+
+.market-brief-headline {
+  font-size: 1.1rem;
+  color: var(--muted);
+  font-style: italic;
+  margin: 0.5rem 0 1rem;
+}
+
+@media (max-width: 600px) {
+  .neighborhood-links {
+    flex-direction: column;
+  }
+}

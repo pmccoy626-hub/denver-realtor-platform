@@ -1,9 +1,9 @@
 export const siteConfig = {
-  siteName: "Denver Realtor Insights",
-  baseUrl: "https://example.com",
-  defaultTitle: "Denver Realtor Insights | Blog, Neighborhoods, Market Updates",
+  siteName: "Denver Property Advisors",
+  baseUrl: "https://denverpropertyadvisors.com",
+  defaultTitle: "Denver Property Advisors | Data-Driven Real Estate Advisory",
   defaultDescription:
-    "SEO-ready Denver real estate content platform with neighborhood hubs, blog posts, and monthly market updates."
+    "Strategic, data-backed real estate advisory for buyers, sellers, and investors across Denver's most competitive neighborhoods."
 };
 
 export function absoluteUrl(path = "/") {
